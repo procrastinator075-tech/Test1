@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: pink;
+    font-family: Arial, sans-serif;
+  }
+
+  .box {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    width: 300px;
+    height: 200px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+  #yes {
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 6px;
+  }
+
+  #no {
+    background: gray;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    position: absolute;
+    left: 180px;
+    top: 120px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Will you be my Valentine? ❤️</h2>
+  <button id="yes" onclick="yesClick()">Yes</button>
+  <button id="no">No</button>
+</div>
+
+<script>
+  const noBtn = document.getElementById("no");
+
+  noBtn.addEventListener("mouseenter", () => {
+    const x = Math.random() * 200;
+    const y = Math.random() * 120;
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+  });
+
+  function yesClick() {
+    alert("Yay! ❤️ You’re my Valentine!");
+  }
+</script>
+
+</body>
+</html>
